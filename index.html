@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convivência Escolar · IFSC Câmpus Lages</title>
+<meta name="description" content="Manual da Família, Código de Convivência Discente e regras de uso do celular do IFSC Câmpus Lages, organizados para estudantes, famílias e professores.">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#2f9e41;
+  --verde-700:#1f7a30;
+  --verde-900:#0f4a1c;
+  --verde-50:#eef8f0;
+  --verde-100:#d6efdb;
+  --vermelho:#cd191e;
+  --vermelho-50:#fdeeee;
+  --ambar:#b7791f;
+  --ambar-50:#fdf6e7;
+  --tinta:#17201a;
+  --texto:#3a4540;
+  --suave:#66736c;
+  --linha:#dfe6e1;
+  --fundo:#f6f8f6;
+  --branco:#fff;
+  --raio:14px;
+  --sombra:0 1px 2px rgba(16,40,24,.06),0 4px 16px rgba(16,40,24,.06);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{margin:0;font-family:"Open Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--tinta);line-height:1.25;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,2.6vw,2.1rem);font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.12rem;font-weight:700}
+h4{font-size:.98rem;font-weight:700}
+p{margin:0 0 .9em}
+a{color:var(--verde-700)}
+ul{padding-left:1.15em;margin:0 0 .9em}
+li{margin:.25em 0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--verde);outline-offset:2px;border-radius:6px}
+
+/* ---------- Barra institucional ---------- */
+.gov{background:var(--verde-900);color:#d7eadb;font-size:.8rem}
+.gov .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.gov a{color:#fff;text-decoration:none}
+.gov a:hover{text-decoration:underline}
+
+/* ---------- Cabeçalho ---------- */
+header.topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta);flex-shrink:0}
+.marca svg{width:34px;height:46px}
+.marca img.logo{height:56px;width:auto;display:block}
+.marca .t1{display:block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--suave);line-height:1.1}
+.marca .t2{display:block;font-size:1.05rem;font-weight:800;color:var(--verde-700);line-height:1.15}
+.marca .t3{display:block;font-size:.8rem;font-weight:600;color:var(--tinta);line-height:1.2}
+nav.menu{margin-left:auto}
+nav.menu ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+nav.menu a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;color:var(--texto);font-weight:600;font-size:.92rem;white-space:nowrap}
+nav.menu a:hover{background:var(--verde-50);color:var(--verde-700)}
+nav.menu a.ativo{background:var(--verde);color:#fff}
+.btn-menu{display:none;margin-left:auto;background:none;border:1px solid var(--linha);border-radius:10px;padding:8px 10px;cursor:pointer}
+
+/* ---------- Seletor de perfil (fixo) ---------- */
+.perfilbar{background:var(--branco);border-bottom:1px solid var(--linha)}
+.perfilbar .wrap{display:flex;align-items:center;gap:14px;height:56px;overflow-x:auto}
+.perfilbar .rot{font-size:.85rem;font-weight:700;color:var(--suave);white-space:nowrap}
+.seg{display:inline-flex;background:var(--fundo);border:1px solid var(--linha);border-radius:999px;padding:4px;gap:2px}
+.seg button{border:0;background:none;font:inherit;font-size:.88rem;font-weight:600;color:var(--texto);padding:6px 14px;border-radius:999px;cursor:pointer;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.seg button:hover{color:var(--verde-700)}
+.seg button[aria-pressed="true"]{background:var(--verde);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.seg svg{width:16px;height:16px}
+.perfilbar .dica{font-size:.8rem;color:var(--suave);white-space:nowrap}
+
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(135deg,var(--verde-900) 0%,var(--verde-700) 55%,var(--verde) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .grade{position:absolute;right:40px;top:40px;display:grid;grid-template-columns:repeat(3,64px);gap:14px;opacity:.14}
+.hero .grade span{width:64px;height:64px;border-radius:12px;background:#fff}
+.hero .grade span.x{background:transparent}
+.hero .grade span.c{border-radius:50%;background:var(--vermelho);opacity:1}
+.hero .wrap{position:relative;z-index:1;padding-top:64px;padding-bottom:72px}
+.selo{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:18px}
+.selo i{width:8px;height:8px;border-radius:50%;background:#fff;display:inline-block}
+.hero h1{color:#fff;font-size:clamp(2rem,4.4vw,3.2rem);font-weight:800;letter-spacing:-.02em;max-width:760px;margin-bottom:.4em}
+.hero p.lead{font-size:1.12rem;max-width:640px;color:#e3f3e6}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.95rem;border:0;cursor:pointer;font-family:inherit}
+.btn-claro{background:#fff;color:var(--verde-900)}
+.btn-claro:hover{background:var(--verde-50)}
+.btn-linha{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn-linha:hover{background:rgba(255,255,255,.1)}
+.hero .docs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;max-width:900px}
+.hero .doc{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--raio);padding:16px 18px;text-decoration:none;color:#fff;transition:background .2s,transform .2s}
+.hero .doc:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero .doc b{display:block;font-size:1rem}
+.hero .doc small{color:#cfe8d4;font-size:.8rem}
+
+/* ---------- Essencial por perfil ---------- */
+.essencial{margin-top:-36px;position:relative;z-index:2}
+.essencial .caixa{background:#fff;border-radius:18px;box-shadow:var(--sombra);border:1px solid var(--linha);padding:28px}
+.essencial .cab{display:flex;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.essencial .cab h2{font-size:1.35rem;margin:0}
+.ess-lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.ess{display:flex;gap:12px;padding:14px;border-radius:12px;background:var(--fundo);border:1px solid var(--linha)}
+.ess .ic{flex-shrink:0;width:36px;height:36px;border-radius:10px;background:var(--verde-50);color:var(--verde-700);display:grid;place-items:center}
+.ess .ic svg{width:20px;height:20px}
+.ess b{display:block;color:var(--tinta);font-size:.95rem;margin-bottom:2px}
+.ess span{font-size:.88rem}
+.ess a{font-size:.85rem;font-weight:600}
+
+/* ---------- Seções ---------- */
+section.bloco{padding:72px 0 24px}
+.sec-cab{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:start;margin-bottom:32px}
+.sec-num{width:56px;height:56px;border-radius:14px;background:var(--verde);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.3rem}
+.sec-cab .sobre{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--verde-700);margin-bottom:4px}
+.sec-cab p{max-width:760px;margin:0;font-size:1.02rem}
+.base{display:inline-flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--verde-50);color:var(--verde-700);border:1px solid var(--verde-100)}
+
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:22px 22px 18px;box-shadow:0 1px 2px rgba(16,40,24,.04);position:relative}
+.card.destaque{border-color:var(--verde-100);background:linear-gradient(180deg,var(--verde-50),#fff 60%)}
+.card h3{display:flex;align-items:center;gap:10px}
+.card h3 .ic{width:34px;height:34px;border-radius:10px;background:var(--verde-50);color:var(--verde-700);display:grid;place-items:center;flex-shrink:0}
+.card h3 .ic svg{width:19px;height:19px}
+.card > :last-child{margin-bottom:0}
+.span2{grid-column:span 2}
+.span3{grid-column:1/-1}
+.publico{display:flex;gap:4px;margin:-4px 0 12px;flex-wrap:wrap}
+.publico span{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:2px 8px;border-radius:6px;background:var(--fundo);color:var(--suave);border:1px solid var(--linha)}
+.subtit{font-size:1.15rem;font-weight:800;color:var(--tinta);margin:44px 0 16px;display:flex;align-items:center;gap:10px}
+.subtit::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--verde)}
+
+.aviso{display:flex;gap:12px;padding:14px 16px;border-radius:12px;border:1px solid;font-size:.93rem;margin:0 0 16px}
+.aviso svg{flex-shrink:0;width:20px;height:20px;margin-top:2px}
+.aviso.info{background:var(--verde-50);border-color:var(--verde-100);color:var(--verde-900)}
+.aviso.alerta{background:var(--vermelho-50);border-color:#f5c6c7;color:#7a1013}
+.aviso.atencao{background:var(--ambar-50);border-color:#f0dcae;color:#6b4710}
+.aviso b{color:inherit}
+.aviso p:last-child{margin:0}
+
+.num-grande{font-size:2.2rem;font-weight:800;color:var(--verde-700);line-height:1}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpi{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:18px}
+.kpi small{display:block;font-size:.85rem;margin-top:6px}
+
+.lista-check{list-style:none;padding:0}
+.lista-check li{position:relative;padding-left:28px;margin:.5em 0}
+.lista-check li::before{content:"";position:absolute;left:0;top:.3em;width:18px;height:18px;border-radius:50%;background:var(--verde-50) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f7a30' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat;border:1px solid var(--verde-100)}
+.lista-x{list-style:none;padding:0}
+.lista-x li{position:relative;padding-left:28px;margin:.5em 0}
+.lista-x li::before{content:"";position:absolute;left:0;top:.3em;width:18px;height:18px;border-radius:50%;background:var(--vermelho-50) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cd191e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E") center/11px no-repeat;border:1px solid #f5c6c7}
+
+ol.passos{list-style:none;padding:0;counter-reset:p;margin:0}
+ol.passos li{counter-increment:p;position:relative;padding:0 0 18px 48px;margin:0}
+ol.passos li::before{content:counter(p);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--verde);color:#fff;font-weight:800;display:grid;place-items:center;font-size:.9rem}
+ol.passos li::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--verde-100)}
+ol.passos li:last-child::after{display:none}
+ol.passos b{color:var(--tinta)}
+.prazo{display:inline-block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--ambar-50);color:#6b4710;border:1px solid #f0dcae;padding:1px 8px;border-radius:6px;margin-left:6px;vertical-align:1px}
+
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--linha);vertical-align:top}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--suave);background:var(--fundo)}
+.tabela{overflow-x:auto;border:1px solid var(--linha);border-radius:12px;background:#fff}
+.tabela table tr:last-child td{border-bottom:0}
+
+/* Abas de gravidade */
+.abas{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.abas button{font:inherit;font-weight:700;font-size:.92rem;border:1.5px solid var(--linha);background:#fff;border-radius:999px;padding:8px 18px;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--texto)}
+.abas button i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.abas button[aria-selected="true"]{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.abas .leve{color:#1f7a30}.abas .leve i{background:#2f9e41}
+.abas .mod{color:#8a5a12}.abas .mod i{background:#d99a2b}
+.abas .grave{color:#a3141a}.abas .grave i{background:var(--vermelho)}
+.painel{display:none}
+.painel.on{display:grid}
+.gravidade{border-left:5px solid}
+.gravidade.leve{border-left-color:var(--verde)}
+.gravidade.mod{border-left-color:#d99a2b}
+.gravidade.grave{border-left-color:var(--vermelho)}
+.medidas{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.medidas span{font-size:.8rem;font-weight:600;padding:4px 10px;border-radius:8px;background:var(--fundo);border:1px solid var(--linha)}
+
+/* Escada de medidas */
+.escada{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);background:#fff}
+.escada > div{padding:22px}
+.escada > div + div{border-left:1px solid var(--linha)}
+.escada .rot{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.escada .e1 .rot{color:var(--verde-700)}
+.escada .e2 .rot{color:#8a5a12}
+.escada .e3 .rot{color:#a3141a}
+.escada .e1{background:linear-gradient(180deg,var(--verde-50),#fff 70%)}
+.escada .e2{background:linear-gradient(180deg,var(--ambar-50),#fff 70%)}
+.escada .e3{background:linear-gradient(180deg,var(--vermelho-50),#fff 70%)}
+
+details.faq{background:#fff;border:1px solid var(--linha);border-radius:12px;margin-bottom:10px}
+details.faq summary{cursor:pointer;list-style:none;padding:14px 48px 14px 18px;font-weight:700;color:var(--tinta);position:relative}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"";position:absolute;right:18px;top:50%;width:10px;height:10px;border-right:2px solid var(--suave);border-bottom:2px solid var(--suave);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details.faq[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+details.faq .corpo{padding:0 18px 16px}
+
+.modelo{background:#fff;border:1px dashed #b9c7bd;border-radius:12px;padding:0;overflow:hidden}
+.modelo pre{margin:0;padding:18px;font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:.85rem;white-space:pre-wrap;color:var(--tinta);background:#fbfcfb}
+.modelo .barra{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--linha);font-weight:700;font-size:.88rem}
+.btn-mini{font:inherit;font-size:.82rem;font-weight:700;background:var(--verde);color:#fff;border:0;border-radius:8px;padding:6px 12px;cursor:pointer}
+.btn-mini:hover{background:var(--verde-700)}
+
+/* Contatos */
+.contato{display:flex;flex-direction:column;gap:2px}
+.contato .setor{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--verde-700)}
+.contato .nome{font-weight:700;color:var(--tinta)}
+.contato .cargo{font-size:.85rem;color:var(--suave);margin-bottom:6px}
+.contato a,.contato span.l{font-size:.9rem;display:flex;align-items:center;gap:8px;text-decoration:none;word-break:break-all}
+.contato a:hover{text-decoration:underline}
+.contato svg{width:15px;height:15px;flex-shrink:0;color:var(--suave)}
+
+/* Documentos para download */
+.g4{grid-template-columns:repeat(4,1fr)}
+.docdl{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);padding:22px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.docdl:hover{border-color:var(--verde);transform:translateY(-2px);box-shadow:var(--sombra)}
+.docdl .capa{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.docdl .capa .ic{width:48px;height:48px;border-radius:12px;background:var(--verde-50);color:var(--verde-700);display:grid;place-items:center}
+.docdl .capa .ic svg{width:26px;height:26px}
+.docdl .fmt{font-size:.72rem;font-weight:800;letter-spacing:.06em;color:var(--vermelho);background:var(--vermelho-50);border:1px solid #f5c6c7;padding:2px 8px;border-radius:6px}
+.docdl .num{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--verde-700);margin-bottom:4px}
+.docdl h3{font-size:1.05rem;margin-bottom:6px}
+.docdl p{font-size:.9rem;flex:1}
+.docdl .rodape-doc{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--linha);padding-top:14px;margin-top:4px}
+.docdl .tam{font-size:.82rem;color:var(--suave)}
+.docdl .baixar{display:inline-flex;align-items:center;gap:6px;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:.85rem;padding:8px 14px;border-radius:999px}
+.docdl .baixar:hover{background:var(--verde-700)}
+.docdl .baixar svg{width:16px;height:16px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:#fff;border:1px solid var(--linha);border-radius:12px;text-decoration:none;font-weight:700;color:var(--tinta);transition:border-color .2s,transform .2s}
+.links a:hover{border-color:var(--verde);transform:translateY(-1px)}
+.links a small{display:block;font-weight:400;color:var(--suave);font-size:.8rem}
+.links svg{width:18px;height:18px;color:var(--verde);flex-shrink:0}
+
+footer{margin-top:72px;background:var(--verde-900);color:#cfe3d3;font-size:.88rem}
+footer .wrap{padding-top:40px;padding-bottom:32px}
+footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+footer a{color:#fff}
+footer ul{list-style:none;padding:0}
+footer .rodape{border-top:1px solid rgba(255,255,255,.15);margin-top:28px;padding-top:18px;font-size:.8rem;color:#a9c7b0}
+footer .marca .t1,footer .marca .t3{color:#cfe3d3}
+footer .marca .t2{color:#fff}
+footer .marca img.logo-branco{height:52px;filter:brightness(0) invert(1)}
+
+.topo-btn{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--verde);color:#fff;border:0;box-shadow:var(--sombra);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.topo-btn.vis{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--tinta);color:#fff;padding:10px 18px;border-radius:10px;font-size:.9rem;opacity:0;transition:.25s;z-index:60}
+.toast.vis{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Filtro por perfil ---------- */
+body[data-perfil="aluno"] [data-p]:not([data-p~="aluno"]),
+body[data-perfil="familia"] [data-p]:not([data-p~="familia"]),
+body[data-perfil="professor"] [data-p]:not([data-p~="professor"]){display:none !important}
+
+/* ---------- Responsivo ---------- */
+@media (max-width:1020px){
+  nav.menu{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--linha);padding:10px 16px}
+  nav.menu.aberto{display:block}
+  nav.menu ul{flex-direction:column}
+  .btn-menu{display:block}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .hero .grade{display:none}
+}
+@media (max-width:720px){
+  html{scroll-padding-top:120px}
+  .wrap{padding:0 16px}
+  .g2,.g3,.g4{grid-template-columns:1fr}
+  .span2{grid-column:auto}
+  .hero .docs{grid-template-columns:1fr}
+  .escada{grid-template-columns:1fr}
+  .escada > div + div{border-left:0;border-top:1px solid var(--linha)}
+  .sec-cab{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .perfilbar .dica{display:none}
+  .seg button{padding:6px 10px}
+  .marca .t3{display:none}
+  .marca img.logo{height:46px}
+}
+@media (max-width:480px){
+  .perfilbar .rot{display:none}
+  .seg button svg{display:none}
+  .seg button{padding:6px 9px;font-size:.82rem}
+  .perfilbar .wrap{justify-content:center}
+  .gov .wrap span{display:none}
+}
+@media print{
+  .gov,.perfilbar,nav.menu,.btn-menu,.topo-btn,.hero .acoes,.abas,.btn-mini{display:none !important}
+  header.topo{position:static}
+  .hero{background:none;color:var(--tinta)}
+  .hero h1,.hero p.lead{color:var(--tinta)}
+  .painel{display:grid !important}
+  .card,.kpi{break-inside:avoid}
+  details.faq .corpo{display:block}
+}
+</style>
+</head>
+<body data-perfil="todos">
+
+<!-- Ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-aluno" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-familia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 20c0-2.2 1-4 3-4s3 1.8 3 4"/></symbol>
+    <symbol id="i-prof" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/><path d="M7 9h6M7 12h4"/></symbol>
+    <symbol id="i-todos" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-relogio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-cel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-cel-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M3 3l18 18"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-porta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/><path d="M10 17l5-5-5-5M15 12H3"/></symbol>
+    <symbol id="i-calend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-mao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6a2 2 0 0 1 4 0v5M11 10V4a2 2 0 0 1 4 0v6M15 10V6a2 2 0 0 1 4 0v7a8 8 0 0 1-8 8h-1a7 7 0 0 1-5.6-2.8L3 16a2 2 0 0 1 3-2.6L7 15"/></symbol>
+    <symbol id="i-onibus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 18v3M16 18v3"/><circle cx="8" cy="14.5" r=".5"/><circle cx="16" cy="14.5" r=".5"/></symbol>
+    <symbol id="i-livro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-nota" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+    <symbol id="i-coracao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-camisa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l5 3-2 4-2-1v12H7V9L5 10 3 6l5-3a4 4 0 0 0 8 0Z"/></symbol>
+    <symbol id="i-alerta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-baixar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-balanca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M3 7h18M6 7l-3 7a3 3 0 0 0 6 0Zm12 0-3 7a3 3 0 0 0 6 0Z"/></symbol>
+    <symbol id="i-cadeado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+    <symbol id="i-ia" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></symbol>
+    <symbol id="i-if" viewBox="0 0 30 40">
+      <circle cx="5" cy="5" r="4.6" fill="#cd191e"/>
+      <g fill="#2f9e41">
+        <rect x="11" y="0.5" width="8.6" height="8.6" rx="1.4"/><rect x="21.2" y="0.5" width="8.6" height="8.6" rx="1.4"/>
+        <rect x="0.5" y="10.7" width="8.6" height="8.6" rx="1.4"/><rect x="11" y="10.7" width="8.6" height="8.6" rx="1.4"/>
+        <rect x="0.5" y="20.9" width="8.6" height="8.6" rx="1.4"/><rect x="11" y="20.9" width="8.6" height="8.6" rx="1.4"/><rect x="21.2" y="20.9" width="8.6" height="8.6" rx="1.4"/>
+        <rect x="0.5" y="31.1" width="8.6" height="8.6" rx="1.4"/><rect x="11" y="31.1" width="8.6" height="8.6" rx="1.4"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="gov">
+  <div class="wrap">
+    <span>Ministério da Educação · Rede Federal de Educação Profissional, Científica e Tecnológica</span>
+    <a href="https://www.ifsc.edu.br/web/campus-lages" target="_blank" rel="noopener">ifsc.edu.br/campus-lages</a>
+  </div>
+</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio">
+      <img class="logo" src="logo.png" width="1422" height="393" alt="Instituto Federal de Santa Catarina, Câmpus Lages">
+    </a>
+    <nav class="menu" id="menu" aria-label="Seções">
+      <ul>
+        <li><a href="#manual">Manual da Família</a></li>
+        <li><a href="#codigo">Código de Convivência</a></li>
+        <li><a href="#celular">Uso do Celular</a></li>
+        <li><a href="#documentos">Documentos</a></li>
+        <li><a href="#contatos">Contatos</a></li>
+      </ul>
+    </nav>
+    <button class="btn-menu" id="btnMenu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="perfilbar">
+    <div class="wrap">
+      <span class="rot" id="rotPerfil">Ver como:</span>
+      <div class="seg" role="group" aria-labelledby="rotPerfil">
+        <button type="button" data-set="todos" aria-pressed="true"><svg><use href="#i-todos"/></svg>Todos</button>
+        <button type="button" data-set="aluno" aria-pressed="false"><svg><use href="#i-aluno"/></svg>Estudante</button>
+        <button type="button" data-set="familia" aria-pressed="false"><svg><use href="#i-familia"/></svg>Família</button>
+        <button type="button" data-set="professor" aria-pressed="false"><svg><use href="#i-prof"/></svg>Professor(a)</button>
+      </div>
+      <span class="dica" id="dicaPerfil">Mostrando o conteúdo completo</span>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="grade" aria-hidden="true">
+    <span class="c"></span><span></span><span></span>
+    <span></span><span></span><span class="x"></span>
+    <span></span><span></span><span></span>
+    <span></span><span></span><span class="x"></span>
+  </div>
+  <div class="wrap">
+    <span class="selo"><i></i>Ano letivo 2027 · Câmpus Lages</span>
+    <h1>Convivência, parceria e respeito: o que cada um precisa saber</h1>
+    <p class="lead">O Manual da Família, o Código de Convivência Discente e as regras de uso do celular, reunidos em uma página. Escolha seu perfil no topo para ver só o que vale para você.</p>
+    <div class="acoes">
+      <a class="btn btn-claro" href="#essencial">Ver o essencial</a>
+      <a class="btn btn-linha" href="#contatos">Falar com o câmpus</a>
+    </div>
+    <div class="docs">
+      <a class="doc" href="#manual"><b>Manual da Família</b><small>Horários, frequência, saídas e apoio</small></a>
+      <a class="doc" href="#codigo"><b>Código de Convivência</b><small>Res. CEPE/IFSC nº 63/2025 e nº 93/2026</small></a>
+      <a class="doc" href="#celular"><b>Uso do Celular</b><small>Res. CEPE/IFSC nº 67/2025 · Lei nº 15.100/2025</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ESSENCIAL POR PERFIL ================= -->
+<section class="essencial" id="essencial">
+  <div class="wrap">
+    <div class="caixa">
+      <div class="cab">
+        <h2 id="essTitulo">O essencial</h2>
+        <span class="tag" id="essTag">para todos</span>
+      </div>
+
+      <!-- Estudante -->
+      <div class="ess-lista" data-p="aluno">
+        <div class="ess"><div class="ic"><svg><use href="#i-cel-off"/></svg></div><div><b>Celular desligado e guardado</b><span>Na aula e nos intervalos do mesmo turno. Só com autorização ou laudo.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-nota"/></svg></div><div><b>Nota 6 e 75% de presença</b><span>Abaixo de 75% de frequência na disciplina, a nota é zero.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-relogio"/></svg></div><div><b>Chegou atrasado?</b><span>Registre pelo QR Code na entrada da sala.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-camera"/></svg></div><div><b>Não grave nem poste colegas</b><span>Gravar sem permissão é ato leve. Postar ou editar é ato grave.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-ia"/></svg></div><div><b>Trabalho feito por IA não é seu</b><span>Entregar como seu é ato moderado. Fraude em avaliação gera nota zero.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-escudo"/></svg></div><div><b>Você sempre é ouvido</b><span>Antes de qualquer medida. E o processo disciplinar não vai para o histórico.</span></div></div>
+      </div>
+
+      <!-- Família -->
+      <div class="ess-lista" data-p="familia">
+        <div class="ess"><div class="ic"><svg><use href="#i-porta"/></svg></div><div><b>Saída antecipada</b><span>Autorize por WhatsApp, e-mail ou declaração. Ligações não são aceitas.</span> <a href="#saida">Como fazer</a></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-email"/></svg></div><div><b>Mantenha o SIGAA atualizado</b><span>Só aceitamos mensagens de telefones e e-mails cadastrados. É por eles que você recebe avisos oficiais.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-doc"/></svg></div><div><b>Atestado em até 48 horas</b><span>Pelo formulário do Registro Acadêmico, a partir do 1º dia de falta.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-alerta"/></svg></div><div><b>Faltas seguidas cancelam a matrícula</b><span>5 dias nos primeiros 15 dias de curso, ou 15 dias a qualquer tempo, sem justificativa.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-tel"/></svg></div><div><b>Precisa falar com seu filho(a)?</b><span>Use os canais oficiais do câmpus: o celular fica guardado na aula.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-familia"/></svg></div><div><b>Você será informado</b><span>De qualquer medida aplicada a estudante adolescente, pelo e-mail cadastrado.</span></div></div>
+      </div>
+
+      <!-- Professor -->
+      <div class="ess-lista" data-p="professor">
+        <div class="ess"><div class="ic"><svg><use href="#i-cel"/></svg></div><div><b>Uso pedagógico é planejado</b><span>Objetivo definido, sob sua orientação, priorizando equipamentos do IFSC.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-mao"/></svg></div><div><b>Uso indevido: acolha e oriente</b><span>É ato leve. Aborde com discrição. Não recolha nem retenha o aparelho.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-email"/></svg></div><div><b>Registre em até 5 dias</b><span>Por e-mail institucional à Coordenação de Curso. Registro não é punição.</span> <a href="#modelo">Ver modelo</a></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-balanca"/></svg></div><div><b>Quem decide é a Coordenação</b><span>A Coordenação de Curso classifica a conduta e define medidas, não o professor.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-alerta"/></svg></div><div><b>Violência ou risco?</b><span>Comunique imediatamente e formalize depois.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-nota"/></svg></div><div><b>Avaliações</b><span>Informe antes os recursos permitidos. Fraude apurada: nota zero no instrumento.</span></div></div>
+      </div>
+
+      <!-- Todos -->
+      <div class="ess-lista" data-p="todos">
+        <div class="ess"><div class="ic"><svg><use href="#i-coracao"/></svg></div><div><b>Cultura da Paz</b><span>Respeito, escuta, cooperação e pertencimento orientam o convívio no câmpus.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-cel-off"/></svg></div><div><b>Celular guardado</b><span>Nos cursos técnicos integrados e concomitantes, proibido na aula e nos intervalos do turno.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-balanca"/></svg></div><div><b>Medidas educativas primeiro</b><span>Leve, moderado ou grave: o Código prioriza diálogo, conciliação e acompanhamento.</span></div></div>
+        <div class="ess"><div class="ic"><svg><use href="#i-email"/></svg></div><div><b>E-mail cadastrado é o canal oficial</b><span>Mantenha telefone e e-mail atualizados no SIGAA, pela secretaria.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1. MANUAL DA FAMÍLIA ================= -->
+<section class="bloco" id="manual">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div class="sec-num">1</div>
+      <div>
+        <div class="sobre">Manual da Família 2027</div>
+        <h2>Normas pedagógicas e de convivência</h2>
+        <p>A educação se constrói de forma coletiva. O manual fortalece a parceria entre o IFSC e as famílias e apresenta as regras de convivência, disciplina e organização pedagógica do câmpus, válidas a partir da matrícula do estudante.</p>
+        <div class="base"><span class="tag">Departamento de Ensino, Pesquisa e Extensão</span><span class="tag">Coordenadoria Pedagógica</span></div>
+      </div>
+    </div>
+
+    <h3 class="subtit" data-p="aluno familia professor">Horários dos cursos</h3>
+    <div class="grid g2" data-p="aluno familia professor">
+      <div class="card destaque">
+        <h3><span class="ic"><svg><use href="#i-relogio"/></svg></span>Integrados ao Ensino Médio</h3>
+        <p style="margin-top:-6px;font-size:.9rem;color:var(--suave)">Técnico em Agricultura · Técnico em Biotecnologia</p>
+        <p><span class="num-grande">13h15–18h15</span><br>De segunda a sexta-feira, à tarde.</p>
+        <p>Uma vez por semana há aula de manhã, das <b>8h às 12h</b>. O dia varia conforme a turma e é informado pela coordenação do curso.</p>
+        <div class="aviso info" data-p="familia aluno"><svg><use href="#i-porta"/></svg><p>Menores de idade só saem <b>antes das 18h</b> com autorização dos responsáveis. A partir das 18h, não é preciso autorização.</p></div>
+      </div>
+      <div class="card destaque">
+        <h3><span class="ic"><svg><use href="#i-relogio"/></svg></span>Concomitantes</h3>
+        <p style="margin-top:-6px;font-size:.9rem;color:var(--suave)">Técnico em Informática para Internet · Técnico em Mecatrônica</p>
+        <p><span class="num-grande">13h45–17h45</span><br>Quatro vezes por semana, à tarde.</p>
+        <p>Para confirmar os dias e horários da turma, consulte a coordenação do curso ou a secretaria.</p>
+        <div class="aviso info" data-p="familia aluno"><svg><use href="#i-porta"/></svg><p>Menores de idade só saem <b>antes das 17h30</b> com autorização dos responsáveis. A partir das 17h30, não é preciso autorização.</p></div>
+      </div>
+    </div>
+
+    <h3 class="subtit">Frequência, atrasos e saídas</h3>
+    <div class="grid g3">
+      <div class="card" data-p="aluno familia professor">
+        <h3><span class="ic"><svg><use href="#i-doc"/></svg></span>Faltas por saúde</h3>
+        <div class="publico"><span>Estudante</span><span>Família</span></div>
+        <p>Devem ser justificadas com <b>atestado médico em até 48 horas</b>, contadas do primeiro dia de ausência.</p>
+        <p>O atestado é enviado <b>obrigatoriamente</b> pelo formulário da página do Registro Acadêmico.</p>
+        <a href="https://www.ifsc.edu.br/web/campus-lages/registro-academico" target="_blank" rel="noopener">Abrir Registro Acadêmico →</a>
+      </div>
+      <div class="card" data-p="aluno familia">
+        <h3><span class="ic"><svg><use href="#i-alerta"/></svg></span>Cancelamento de matrícula</h3>
+        <div class="publico"><span>Estudante</span><span>Família</span></div>
+        <p>Pelo Art. 88 do Regulamento Didático-Pedagógico, o IFSC poderá cancelar a matrícula por:</p>
+        <ul class="lista-x">
+          <li><b>Substituição por outro candidato:</b> 5 dias seguidos de falta sem justificativa nos primeiros 15 dias de curso.</li>
+          <li><b>Abandono:</b> 15 dias seguidos de falta sem justificativa.</li>
+        </ul>
+      </div>
+      <div class="card" data-p="aluno familia professor">
+        <h3><span class="ic"><svg><use href="#i-relogio"/></svg></span>Chegadas tardias</h3>
+        <div class="publico"><span>Estudante</span><span>Professor</span></div>
+        <p>Valem para cursos integrados e concomitantes. O estudante registra o atraso pelo <b>QR Code</b> na entrada da sala de aula.</p>
+        <p data-p="professor familia aluno">Os dados vão direto para o e-mail do professor da disciplina e do coordenador do curso.</p>
+      </div>
+    </div>
+
+    <div class="card" id="saida" style="margin-top:18px" data-p="familia aluno professor">
+      <div class="grid g2" style="gap:28px">
+        <div>
+          <h3><span class="ic"><svg><use href="#i-porta"/></svg></span>Como autorizar a saída antecipada</h3>
+          <div class="publico"><span>Família</span><span>Estudante</span></div>
+          <p>A autorização dos responsáveis deve chegar por um destes meios:</p>
+          <ol class="passos">
+            <li><b>Mensagem por WhatsApp</b><br>enviada por um dos responsáveis.</li>
+            <li><b>E-mail de um dos responsáveis</b></li>
+            <li><b>Declaração</b> (modelo do IFSC) assinada pelo responsável, com os dados do estudante e o motivo da saída.</li>
+          </ol>
+        </div>
+        <div>
+          <div class="aviso alerta"><svg><use href="#i-alerta"/></svg><div><p><b>Não aceitamos autorização por ligação telefônica.</b></p><p>Mensagens de contatos não cadastrados também não são aceitas.</p></div></div>
+          <div class="aviso info"><svg><use href="#i-info"/></svg><div><p>Por WhatsApp e e-mail, o número ou o endereço usado precisa estar <b>registrado no cadastro do estudante no SIGAA</b>.</p><p>Mudou de telefone ou e-mail? Peça antes a atualização do cadastro na <b>Secretaria</b>: (49) 3221-4215.</p></div></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="subtit" data-p="aluno familia professor">Avaliação e atendimento extraclasse</h3>
+    <div class="kpis" data-p="aluno familia professor">
+      <div class="kpi"><div class="num-grande">0 a 10</div><small>Notas registradas no SIGAA em valores inteiros.</small></div>
+      <div class="kpi"><div class="num-grande">6</div><small>Nota mínima para aprovação.</small></div>
+      <div class="kpi"><div class="num-grande">75%</div><small>Presença mínima. Abaixo disso, nota 0 no componente.</small></div>
+      <div class="kpi"><div class="num-grande">SIGAA</div><small>Cronograma de provas, trabalhos e material didático.</small></div>
+    </div>
+    <div class="grid g2" style="margin-top:18px" data-p="aluno familia professor">
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-mao"/></svg></span>Atendimento extraclasse</h3>
+        <p>Oferecido aos estudantes com dificuldade de aprendizagem. O horário é agendado <b>diretamente com o professor</b>.</p>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-escudo"/></svg></span>Educação Especial</h3>
+        <p>Estudantes público-alvo da Educação Especial, ou com laudo que indique adaptações, têm a avaliação adaptada após análise do <b>Núcleo de Acessibilidade Educacional (NAE)</b> e do docente de Educação Especial.</p>
+      </div>
+    </div>
+
+    <h3 class="subtit" data-p="aluno familia">Material, uniforme, apoio e transporte</h3>
+    <div class="grid g2" data-p="aluno familia">
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-livro"/></svg></span>Material didático</h3>
+        <p>Disponibilizado pelos professores no <b>SIGAA</b>. Livros, apostilas e revistas do plano de ensino podem ser consultados ou emprestados na <b>biblioteca do câmpus</b>.</p>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-camisa"/></svg></span>Uniforme</h3>
+        <p><b>Não é obrigatório.</b> Turmas que confeccionam moletons ou jaquetas devem informar a coordenação do curso e a direção, pois a peça pode levar a logomarca do IFSC.</p>
+        <p>Roupas específicas para educação física e laboratórios podem ser solicitadas pelo curso.</p>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-coracao"/></svg></span>Assistência Estudantil</h3>
+        <p>Editais, prazos e documentos ficam na página da Coordenadoria Pedagógica.</p>
+        <div class="aviso atencao"><svg><use href="#i-info"/></svg><p>O edital de <b>2027</b> traz mudanças ligadas ao <b>CadÚnico</b>. Os documentos aceitos serão informados aos bolsistas e publicados na página da Coordenadoria.</p></div>
+        <p style="font-size:.9rem">Quem comprovar renda pelo CadÚnico deve emitir o cadastro na Secretaria de Assistência Social ou no CRAS do município. Quem já tem cadastro pode consultar e imprimir o resumo no <a href="https://cadunico.dataprev.gov.br/portal/" target="_blank" rel="noopener">portal da Dataprev</a>.</p>
+        <a href="https://www.ifsc.edu.br/web/campus-lages/coordenadoria-pedagogica" target="_blank" rel="noopener">Página da Coordenadoria Pedagógica →</a>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-onibus"/></svg></span>Transporte escolar</h3>
+        <p>O <b>Cartão Escolar</b> da Transul dá até <b>50% de desconto</b> nas passagens do transporte público de Lages, no trajeto casa-escola-casa e em dias de aula.</p>
+        <h4>Leve à Transul (originais):</h4>
+        <ul class="lista-check">
+          <li>CPF e RG (menores de 14 anos sem RG: certidão de nascimento).</li>
+          <li>Comprovante de residência de até 3 meses (água, luz ou telefone), no nome do aluno ou dos pais. Fotos e cópias não são aceitas.</li>
+          <li>Declaração de matrícula emitida no SIGAA nos últimos 30 dias, com turno e série. Aulas em turnos diferentes exigem comprovação dos dias e horários.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="subtit" data-p="aluno familia professor">Responsabilidades do estudante</h3>
+    <div class="card" data-p="aluno familia professor">
+      <p>O IFSC é um ambiente de aprendizado, e o bom andamento das aulas depende de uma parceria entre todos.</p>
+      <div class="grid g3" style="gap:6px 28px">
+        <ul class="lista-check" style="margin:0">
+          <li><b>Participação:</b> estar atento e participar das aulas.</li>
+          <li><b>Respeito:</b> tratar todos com respeito.</li>
+          <li><b>Material:</b> trazer diariamente o material solicitado.</li>
+          <li><b>Pontualidade:</b> cumprir horários e atividades programadas.</li>
+        </ul>
+        <ul class="lista-check" style="margin:0">
+          <li><b>Estudo:</b> estudar os conteúdos e pedir ajuda ao professor.</li>
+          <li><b>Tarefas:</b> fazer as tarefas com dedicação e no prazo.</li>
+          <li><b>Comunicação:</b> entregar aos pais comunicados e notas em tempo hábil.</li>
+          <li><b>Informação:</b> saber conteúdos, tarefas e datas de avaliação, mesmo quando faltar.</li>
+        </ul>
+        <ul class="lista-check" style="margin:0">
+          <li><b>Faltas:</b> avisar o professor e pedir novas oportunidades quando necessário.</li>
+          <li><b>Diversidade:</b> respeitar a diversidade cultural, política, ideológica, de gênero, étnica, religiosa e sexual.</li>
+          <li><b>Áreas restritas:</b> pedir autorização para acessá-las.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="aviso atencao" style="margin-top:18px" data-p="familia">
+      <svg><use href="#i-doc"/></svg>
+      <p><b>Termo de Ciência e Concordância do Responsável:</b> ao final do Manual da Família há um termo que deve ser <b>assinado e entregue obrigatoriamente ao coordenador de curso</b>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. CÓDIGO DE CONVIVÊNCIA ================= -->
+<section class="bloco" id="codigo">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div class="sec-num">2</div>
+      <div>
+        <div class="sobre">Código de Convivência Discente</div>
+        <h2>Direitos, deveres e o que acontece quando uma regra é descumprida</h2>
+        <p>O Código vale para todos os estudantes do IFSC, em qualquer espaço acadêmico, físico ou virtual, interno ou externo: salas, laboratórios, visitas técnicas, estágios e atividades de extensão. Ninguém pode descumpri-lo alegando desconhecimento.</p>
+        <div class="base"><span class="tag">Res. CEPE/IFSC nº 63/2025 · em vigor desde 1º/8/2025</span><span class="tag">Res. CEPE/IFSC nº 93/2026 (fluxos) · em vigor desde 6/11/2026</span></div>
+      </div>
+    </div>
+
+    <div class="grid g2" data-p="aluno familia professor">
+      <div class="card destaque">
+        <h3><span class="ic"><svg><use href="#i-escudo"/></svg></span>Direitos do estudante</h3>
+        <div class="publico"><span>Estudante</span><span>Família</span></div>
+        <ul class="lista-check">
+          <li>Ambiente democrático, livre de discriminação, constrangimento e intolerância.</li>
+          <li>Ser tratado com respeito, sem distinção de idade, gênero, etnia, credo, deficiência, orientação sexual, estilo ou convicções.</li>
+          <li>Ser comunicado de qualquer falta disciplinar, com ampla defesa e contraditório.</li>
+          <li>Privacidade dos dados pessoais sensíveis.</li>
+          <li>Usar o nome social.</li>
+          <li>Atendimento educacional especializado, quando for público da educação especial.</li>
+          <li>Participar de grêmios e entidades estudantis, eleger o representante de turma e participar de conselhos de classe.</li>
+          <li>Acesso ao plano de ensino de cada componente e ao projeto pedagógico do curso.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-nota"/></svg></span>Principais deveres</h3>
+        <div class="publico"><span>Estudante</span></div>
+        <ul class="lista-check">
+          <li>Agir com integridade, civilidade e honestidade, inclusive no lazer e no descanso.</li>
+          <li>Participar com pontualidade e frequência, trazendo o material necessário.</li>
+          <li>Usar vestimentas e EPIs indicados em laboratórios e atividades práticas.</li>
+          <li>Zelar pelo patrimônio e reparar danos causados intencionalmente.</li>
+          <li>Manter o e-mail e os dados cadastrais atualizados no Registro Acadêmico.</li>
+          <li>Pedir autorização antes de gravar, filmar ou fotografar atividades e pessoas.</li>
+          <li>Não fumar, não portar armas e não usar álcool ou drogas nos espaços acadêmicos.</li>
+          <li>Não apresentar como seu um trabalho feito por outra pessoa ou por inteligência artificial.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="subtit">Como o Código classifica as condutas</h3>
+    <div class="abas" role="tablist" aria-label="Gravidade da conduta">
+      <button class="leve" role="tab" aria-selected="true" aria-controls="p-leve" id="t-leve"><i></i>Atos leves</button>
+      <button class="mod" role="tab" aria-selected="false" aria-controls="p-mod" id="t-mod"><i></i>Atos moderados</button>
+      <button class="grave" role="tab" aria-selected="false" aria-controls="p-grave" id="t-grave"><i></i>Atos graves</button>
+    </div>
+
+    <div class="painel grid g2 on" id="p-leve" role="tabpanel" aria-labelledby="t-leve">
+      <div class="card gravidade leve">
+        <h3>Exemplos de atos leves <span style="font-weight:400;color:var(--suave);font-size:.85rem">(art. 7º)</span></h3>
+        <ul>
+          <li>Usar celular ou equipamentos de som e imagem sem autorização.</li>
+          <li>Fotografar, filmar ou gravar colegas e servidores sem permissão.</li>
+          <li>Sair da sala ou de outro espaço sem justificativa ou consentimento.</li>
+          <li>Interferir no andamento das aulas, dentro ou fora da sala.</li>
+          <li>Adolescente que vem ao câmpus e não vai ao local da atividade.</li>
+          <li>Entrar em áreas restritas sem autorização ou usar mal espaços e sistemas.</li>
+          <li>Comer ou beber onde deve ser evitado, sem autorização.</li>
+          <li>Desrespeitar as normas da biblioteca; praticar comércio sem autorização.</li>
+          <li>Facilitar a entrada de pessoas não autorizadas no câmpus.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>O que costuma acontecer</h3>
+        <p>Preferência por <b>medidas educativas</b>: conversa orientativa, conciliação e diálogo com a família do adolescente.</p>
+        <p>Medidas disciplinares possíveis, aplicadas pela Coordenação de Curso ou chefia competente:</p>
+        <div class="medidas"><span>Advertência verbal</span><span>Advertência escrita</span></div>
+        <div class="aviso atencao" style="margin-top:16px"><svg><use href="#i-relogio"/></svg><p><b>Reincidência em até 180 dias</b> pode fazer um ato leve ser tratado como moderado.</p></div>
+      </div>
+    </div>
+
+    <div class="painel grid g2" id="p-mod" role="tabpanel" aria-labelledby="t-mod">
+      <div class="card gravidade mod">
+        <h3>Atos moderados <span style="font-weight:400;color:var(--suave);font-size:.85rem">(art. 8º)</span></h3>
+        <ul>
+          <li>Usar meios não permitidos em avaliações, pedir que colegas façam suas tarefas ou apresentar como seu um trabalho feito por outra pessoa ou por IA.</li>
+          <li>Desrespeitar servidores, estudantes, visitantes ou qualquer pessoa nos espaços acadêmicos.</li>
+          <li>Fazer comentários, inclusive em ambiente digital, que humilhem, perturbem ou difamem a comunidade ou a Instituição.</li>
+          <li>Promover eventos usando a marca do IFSC sem autorização.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>O que costuma acontecer</h3>
+        <p>Medidas educativas e, se necessário, complementares. Medidas disciplinares possíveis:</p>
+        <div class="medidas"><span>Advertência escrita</span><span>Suspensão de 1 a 3 dias</span></div>
+        <p style="margin-top:12px">Fraude em avaliação leva à <b>anulação da atividade e nota zero</b> naquele instrumento, preservado o direito à recuperação. Quem colabora com a fraude também responde.</p>
+        <div class="aviso atencao"><svg><use href="#i-relogio"/></svg><p><b>Reincidência em até 180 dias</b> pode fazer um ato moderado ser tratado como grave e levar a um Processo Disciplinar Discente (PDD).</p></div>
+      </div>
+    </div>
+
+    <div class="painel grid g2" id="p-grave" role="tabpanel" aria-labelledby="t-grave">
+      <div class="card gravidade grave">
+        <h3>Atos graves <span style="font-weight:400;color:var(--suave);font-size:.85rem">(art. 9º)</span></h3>
+        <ul>
+          <li>Assédio moral ou sexual, bullying, cyberbullying e outras violências.</li>
+          <li>Compartilhar, postar ou editar imagens e vídeos de colegas ou servidores sem permissão.</li>
+          <li>Discriminação ou preconceito de raça, cor, etnia, gênero, religião, sexualidade ou origem.</li>
+          <li>Trotes, coação, importunação ou violência física, moral e psicológica.</li>
+          <li>Fraudar documentos ou fazer declaração falsa para obter vantagem.</li>
+          <li>Álcool ou drogas: fornecer, vender, usar ou estar sob efeito nos espaços acadêmicos.</li>
+          <li>Portar armas, explosivos ou materiais tóxicos; fumar no câmpus.</li>
+          <li>Vandalismo, furto, ou descumprir normas de segurança de laboratórios.</li>
+          <li>Símbolos ou propaganda de movimentos supremacistas.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>O que costuma acontecer</h3>
+        <p>Pode ser instaurado um <b>Processo Disciplinar Discente (PDD)</b>, conduzido por comissão de no mínimo três servidores. Medidas possíveis:</p>
+        <div class="medidas"><span>Suspensão de 1 a 5 dias</span><span>Cancelamento de matrícula</span></div>
+        <p style="margin-top:12px">Para estudante adolescente da educação básica, o cancelamento exige comunicação prévia por escrito aos responsáveis e ao Conselho Tutelar.</p>
+        <div class="aviso alerta"><svg><use href="#i-alerta"/></svg><p>Em casos de violência, assédio ou indício de crime, a Direção-Geral comunica, quando cabível, os órgãos competentes e, se for adolescente, o Conselho Tutelar.</p></div>
+      </div>
+    </div>
+
+    <h3 class="subtit">Três tipos de medida</h3>
+    <div class="escada">
+      <div class="e1">
+        <div class="rot">Educativas</div>
+        <h4>Sempre que possível, vêm primeiro</h4>
+        <ul style="margin:0">
+          <li>Conversa orientativa individual ou coletiva</li>
+          <li>Conciliação entre as partes, com práticas restaurativas</li>
+          <li>Conversa com a família, se o estudante for adolescente</li>
+        </ul>
+      </div>
+      <div class="e2">
+        <div class="rot">Complementares</div>
+        <h4>Apoio ao estudante</h4>
+        <ul style="margin:0">
+          <li>Acompanhamento pedagógico e psicológico</li>
+          <li>Encaminhamento a serviços de saúde ou socioassistenciais</li>
+          <li>Orientação familiar</li>
+          <li>Reparação de danos materiais</li>
+        </ul>
+        <p style="font-size:.85rem;margin:.6em 0 0">A participação é obrigatória quando determinada.</p>
+      </div>
+      <div class="e3">
+        <div class="rot">Disciplinares</div>
+        <h4>Proporcionais à gravidade</h4>
+        <ul style="margin:0">
+          <li>Advertência verbal</li>
+          <li>Advertência escrita</li>
+          <li>Suspensão</li>
+          <li>Cancelamento de matrícula (só após PDD)</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="subtit">O caminho de uma ocorrência</h3>
+    <div class="grid g2">
+      <div class="card">
+        <ol class="passos">
+          <li><b>Identificação e acolhimento</b><br>Qualquer servidor que percebe ou recebe o relato acolhe o estudante, com escuta e postura educativa, não punitiva.</li>
+          <li><b>Registro da ocorrência</b> <span class="prazo">até 5 dias</span><br>Por e-mail institucional à Coordenação de Curso. O registro documenta o fato e <b>não é punição</b>.</li>
+          <li><b>Avaliação inicial</b> <span class="prazo">até 5 dias úteis</span><br>A Coordenação de Curso, com a Coordenadoria Pedagógica, analisa os fatos e <b>ouve o estudante</b> antes de classificar a conduta.</li>
+          <li><b>Medidas e comunicação</b><br>A decisão é comunicada ao estudante e, se adolescente, aos responsáveis, pelo e-mail cadastrado no sistema acadêmico.</li>
+          <li><b>Acompanhamento</b><br>Conversas de orientação, apoio pedagógico e monitoramento da frequência, para prevenir novas ocorrências.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-balanca"/></svg></span>Quando há Processo Disciplinar (PDD)</h3>
+        <p>Só em <b>atos graves</b> ou <b>reincidência em atos moderados</b>. A Chefia do DEPE decide sobre a abertura.</p>
+        <ul class="lista-check">
+          <li>O estudante é avisado do processo e tem <b>5 dias úteis</b> para apresentar sua versão, documentos e testemunhas.</li>
+          <li>Adolescentes são ouvidos com acompanhamento dos pais ou responsáveis.</li>
+          <li>A comissão emite relatório em até 7 dias úteis.</li>
+          <li>Cabe <b>recurso em até 3 dias úteis</b> à Chefia do DEPE e, depois, à Direção-Geral.</li>
+          <li>O processo tramita em sigilo e <b>não consta no histórico escolar</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:18px">
+      <div class="aviso info" data-p="aluno familia professor" style="margin:0"><svg><use href="#i-escudo"/></svg><p><b>Garantias:</b> o estudante sempre pode se manifestar antes de qualquer medida, e todo o procedimento é conduzido de forma não vexatória.</p></div>
+      <div class="aviso info" data-p="familia professor" style="margin:0"><svg><use href="#i-familia"/></svg><p><b>Família:</b> os responsáveis por adolescentes (12 a 18 anos) são informados de qualquer medida e da abertura de PDD. A conciliação exige o consentimento deles.</p></div>
+      <div class="aviso alerta" data-p="aluno familia professor" style="margin:0"><svg><use href="#i-alerta"/></svg><p><b>Violência, assédio ou risco:</b> comunique imediatamente. Esses casos seguem a Política de Prevenção e Combate ao Assédio e às Violências do IFSC.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. USO DO CELULAR ================= -->
+<section class="bloco" id="celular">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div class="sec-num">3</div>
+      <div>
+        <div class="sobre">Uso do celular e outros aparelhos</div>
+        <h2>Celular guardado, aula com foco</h2>
+        <p>A regra existe para preservar a saúde mental, física e psíquica dos estudantes. Ela segue a Lei federal nº 15.100/2025 e é regulamentada no IFSC pela Resolução CEPE nº 67/2025.</p>
+        <div class="base"><span class="tag">Res. CEPE/IFSC nº 67/2025 · em vigor desde 1º/8/2025</span><span class="tag">Lei nº 15.100/2025</span><span class="tag">Decreto nº 12.385/2025</span></div>
+      </div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card destaque span2">
+        <h3><span class="ic"><svg><use href="#i-cel-off"/></svg></span>Qual regra vale para cada turma</h3>
+        <div class="tabela">
+          <table>
+            <thead><tr><th>Oferta</th><th>Regra</th></tr></thead>
+            <tbody>
+              <tr><td><b>Técnicos integrados e concomitantes</b></td><td>Uso de aparelhos pessoais <b>proibido nas aulas e nos intervalos entre aulas do mesmo turno</b>. O período entre turnos não está incluído.</td></tr>
+              <tr><td><b>Educação de Jovens e Adultos (EJA)</b></td><td>A proibição não se aplica, mas o uso deve seguir os princípios pedagógicos do IFSC.</td></tr>
+              <tr><td><b>Todas as ofertas</b></td><td>O celular só pode ser usado para <b>atividade acadêmica</b> e com <b>autorização do servidor responsável</b> (Código de Convivência, art. 5º, XXIV).</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-cel"/></svg></span>Não é só o celular</h3>
+        <p>A regra inclui <b>notebooks, tablets, relógios inteligentes, câmeras e fones de ouvido</b> pessoais.</p>
+        <p>Vale em sala, em laboratório e em outros espaços de atividade pedagógica orientada.</p>
+      </div>
+    </div>
+
+    <h3 class="subtit">Quando o uso é permitido</h3>
+    <div class="tabela">
+      <table>
+        <thead><tr><th style="width:26%">Situação</th><th>Como funciona</th></tr></thead>
+        <tbody>
+          <tr><td><b>Uso pedagógico</b></td><td>Planejado, com objetivo definido e sob orientação do professor. Prioriza-se o uso coletivo e os equipamentos do IFSC.</td></tr>
+          <tr><td><b>Deficiência</b></td><td>Como tecnologia assistiva, com atestado, laudo ou documento assinado por profissional de saúde que indique o uso.</td></tr>
+          <tr><td><b>Condição de saúde</b></td><td>Para monitoramento ou cuidado de saúde, com o mesmo tipo de documento.</td></tr>
+          <tr><td><b>Ainda sem documento</b></td><td>Nos dois casos acima, pode haver autorização provisória, com ciência e recomendação do NAE e/ou da Coordenadoria Pedagógica.</td></tr>
+          <tr><td><b>Direitos fundamentais</b></td><td>Uso para garantir direitos fundamentais da comunidade escolar, inclusive em casos de perigo, necessidade ou força maior.</td></tr>
+          <tr><td><b>Emergência</b></td><td>Um servidor pode autorizar o uso em situações como desastre natural ou risco iminente à segurança.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card">
+        <h3><span class="ic"><svg><use href="#i-cadeado"/></svg></span>Onde o aparelho fica</h3>
+        <p>Em <b>armário com compartimento individual trancado</b>. Sem armário, <b>desligado, na mochila ou bolsa</b> do próprio estudante.</p>
+        <p>A guarda e o controle do aparelho são <b>responsabilidade exclusiva do estudante</b>.</p>
+      </div>
+      <div class="card" data-p="aluno familia professor">
+        <h3><span class="ic"><svg><use href="#i-camera"/></svg></span>Fotos, vídeos e redes sociais</h3>
+        <p>Gravar ou fotografar exige autorização do servidor responsável e permissão das pessoas.</p>
+        <p>Publicar conteúdo que prejudique a imagem de colegas, professores ou da escola, ou praticar cyberbullying, é investigado e pode levar a medidas disciplinares.</p>
+      </div>
+      <div class="card" data-p="familia aluno">
+        <h3><span class="ic"><svg><use href="#i-tel"/></svg></span>Para a família</h3>
+        <p>Precisa falar com seu filho(a) durante a aula? Use os <b>canais oficiais</b> do câmpus:</p>
+        <ul class="lista-check" style="margin:0">
+          <li>Recepção: (49) 3221-4201</li>
+          <li>Coordenadoria Pedagógica: (49) 3221-4270</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Professores -->
+    <div data-p="professor">
+      <h3 class="subtit">Para professores: na sala de aula</h3>
+      <div class="grid g2">
+        <div class="card">
+          <h3><span class="ic"><svg><use href="#i-nota"/></svg></span>Antes de autorizar o uso pedagógico</h3>
+          <ul class="lista-check">
+            <li>O uso está planejado e tem objetivo pedagógico definido?</li>
+            <li>A atividade ocorrerá sob sua orientação?</li>
+            <li>Dá para usar equipamentos do IFSC? Eles têm prioridade sobre os aparelhos pessoais.</li>
+            <li>A atividade pode ser coletiva? Essa é a forma prioritária.</li>
+          </ul>
+          <h4>Na aula</h4>
+          <ul style="margin:0">
+            <li><b>Combine o uso:</b> para que serve, quando começa e quando termina.</li>
+            <li><b>Ofereça alternativas:</b> computadores do laboratório ou equipamento compartilhado.</li>
+            <li><b>Encerre com clareza:</b> peça que guardem os aparelhos ao fim da tarefa.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3><span class="ic"><svg><use href="#i-mao"/></svg></span>Diante do uso indevido</h3>
+          <ol class="passos">
+            <li><b>Verifique se o uso está autorizado.</b> Em dúvida sobre laudo ou saúde, trate com o estudante em particular ou consulte a Coordenadoria Pedagógica ou o NAE.</li>
+            <li><b>Acolha e oriente.</b> Aborde com discrição, ouça o estudante e peça que guarde o aparelho. Não o exponha.</li>
+            <li><b>Comunique</b> a ocorrência por e-mail à Coordenação de Curso.</li>
+            <li><b>Formalize em até 5 dias</b> pelo e-mail institucional, usando o modelo abaixo.</li>
+          </ol>
+          <div class="aviso atencao" style="margin:0"><svg><use href="#i-alerta"/></svg><p>Nenhuma das resoluções prevê que o professor <b>recolha ou retenha</b> o aparelho. As medidas (conversa, conciliação, advertência) são definidas pela Coordenação de Curso.</p></div>
+        </div>
+      </div>
+
+      <div class="modelo" id="modelo" style="margin-top:18px">
+        <div class="barra"><span>Modelo de registro de ocorrência</span><button class="btn-mini" type="button" id="copiar">Copiar modelo</button></div>
+<pre id="textoModelo">Assunto: Registro de ocorrência — [curso/turma]
+
+Data, horário e local: [dd/mm/aaaa], [hh:mm], [sala ou laboratório]
+Curso, turma e componente: [preencher]
+Estudante(s) envolvido(s): [nome completo]
+Outras pessoas presentes: [preencher, se houver]
+
+O que aconteceu:
+[Exemplo: durante a explicação, o estudante usou o celular para trocar mensagens, sem autorização.]
+
+Orientação dada:
+[Exemplo: conversei com o estudante, lembrei a regra e pedi que guardasse o aparelho. Ele guardou.]
+
+Servidor(a) que registra: [nome e e-mail institucional]</pre>
+      </div>
+      <div class="aviso info" style="margin-top:12px"><svg><use href="#i-cadeado"/></svg><p><b>Sigilo:</b> descreva apenas fatos, sem opiniões. Trate o registro como informação protegida pela LGPD: envie só a quem precisa atuar no caso e evite grupos de mensagens.</p></div>
+    </div>
+
+    <h3 class="subtit">Perguntas frequentes</h3>
+    <details class="faq" data-p="aluno familia">
+      <summary>Posso usar o celular no intervalo?</summary>
+      <div class="corpo"><p>Nos cursos técnicos integrados e concomitantes, não durante os intervalos entre aulas do mesmo turno. O período entre turnos (por exemplo, entre a aula da manhã e a da tarde) não está incluído na proibição.</p></div>
+    </details>
+    <details class="faq" data-p="aluno familia">
+      <summary>Tenho uma condição de saúde que exige o celular. O que faço?</summary>
+      <div class="corpo"><p>Apresente atestado, laudo ou documento assinado por profissional de saúde indicando o uso. Se ainda não tiver o documento, procure a Coordenadoria Pedagógica ou o NAE: pode haver autorização provisória.</p></div>
+    </details>
+    <details class="faq" data-p="aluno familia professor">
+      <summary>O que acontece se o estudante for pego usando o celular sem autorização?</summary>
+      <div class="corpo"><p>É um ato leve. O professor orienta, pede que guarde o aparelho e registra a ocorrência. A Coordenação de Curso ouve o estudante e, em geral, aplica medida educativa (conversa, diálogo com a família). A repetição em até 180 dias pode agravar a classificação.</p></div>
+    </details>
+    <details class="faq" data-p="professor">
+      <summary>Posso recolher o celular do estudante?</summary>
+      <div class="corpo"><p>Nenhuma das resoluções (63/2025, 67/2025 e 93/2026) prevê que o professor recolha ou retenha o aparelho. A guarda é responsabilidade do estudante. Oriente, peça que guarde e registre a ocorrência.</p></div>
+    </details>
+    <details class="faq" data-p="professor">
+      <summary>Quem aplica a advertência?</summary>
+      <div class="corpo"><p>A Coordenação de Curso (ou a chefia competente), depois de ouvir o estudante. O professor acolhe, comunica e registra; não classifica a conduta nem aplica a medida.</p></div>
+    </details>
+    <details class="faq">
+      <summary>Onde denunciar problemas na aplicação da regra do celular?</summary>
+      <div class="corpo"><p>Pela plataforma <a href="https://falabr.cgu.gov.br" target="_blank" rel="noopener">Fala.BR</a>, canal integrado de ouvidoria do Governo Federal (Res. 67/2025, art. 17).</p></div>
+    </details>
+  </div>
+</section>
+
+<!-- ================= DOCUMENTOS ================= -->
+<section class="bloco" id="documentos">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div class="sec-num">
+        <svg width="26" height="26"><use href="#i-baixar"/></svg>
+      </div>
+      <div>
+        <div class="sobre">Documentos oficiais</div>
+        <h2>Baixe os documentos completos</h2>
+        <p>Esta página é um resumo. Em caso de dúvida ou divergência, valem os textos integrais abaixo.</p>
+      </div>
+    </div>
+    <div class="grid g4">
+      <article class="docdl">
+        <div class="capa"><span class="ic"><svg><use href="#i-familia"/></svg></span><span class="fmt">PDF</span></div>
+        <div class="num">Manual da Família 2027</div>
+        <h3>Normas pedagógicas e de convivência</h3>
+        <p>Horários, frequência, saídas antecipadas, avaliação, contatos e o termo de ciência do responsável.</p>
+        <div class="rodape-doc"><span class="tam">4,3 MB</span><a class="baixar" href="arquivos/Manual_da_Familia.pdf" download><svg><use href="#i-baixar"/></svg>Baixar</a></div>
+      </article>
+      <article class="docdl">
+        <div class="capa"><span class="ic"><svg><use href="#i-balanca"/></svg></span><span class="fmt">PDF</span></div>
+        <div class="num">Res. CEPE/IFSC nº 63/2025</div>
+        <h3>Código de Convivência Discente</h3>
+        <p>Direitos e deveres dos estudantes, classificação das condutas e medidas educativas e disciplinares.</p>
+        <div class="rodape-doc"><span class="tam">268 KB</span><a class="baixar" href="arquivos/Resolucao_63_2026.pdf" download><svg><use href="#i-baixar"/></svg>Baixar</a></div>
+      </article>
+      <article class="docdl">
+        <div class="capa"><span class="ic"><svg><use href="#i-cel"/></svg></span><span class="fmt">PDF</span></div>
+        <div class="num">Res. CEPE/IFSC nº 67/2025</div>
+        <h3>Uso de celulares e aparelhos eletrônicos</h3>
+        <p>Regulamenta a Lei nº 15.100/2025 no IFSC: proibição, exceções, uso pedagógico e guarda dos aparelhos.</p>
+        <div class="rodape-doc"><span class="tam">135 KB</span><a class="baixar" href="arquivos/Resolucao_67_2025.pdf" download><svg><use href="#i-baixar"/></svg>Baixar</a></div>
+      </article>
+      <article class="docdl">
+        <div class="capa"><span class="ic"><svg><use href="#i-doc"/></svg></span><span class="fmt">PDF</span></div>
+        <div class="num">Res. CEPE/IFSC nº 93/2026</div>
+        <h3>Fluxos e procedimentos do Código</h3>
+        <p>Responsabilidades, prazos e passo a passo para registro de ocorrências e Processo Disciplinar Discente.</p>
+        <div class="rodape-doc"><span class="tam">896 KB</span><a class="baixar" href="arquivos/Resolucao_93_2026.pdf" download><svg><use href="#i-baixar"/></svg>Baixar</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTATOS ================= -->
+<section class="bloco" id="contatos">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div class="sec-num">
+        <svg width="26" height="26"><use href="#i-tel"/></svg>
+      </div>
+      <div>
+        <div class="sobre">Contatos e links</div>
+        <h2>Fale com o câmpus</h2>
+        <p>A Coordenadoria Pedagógica fica nas salas 03 e 04, no térreo, próximas à recepção.</p>
+      </div>
+    </div>
+
+    <div class="grid g3">
+      <div class="card contato" style="border-top:4px solid var(--verde)">
+        <span class="setor">Coordenadoria Pedagógica</span>
+        <span class="nome">Elisandra da Silva Alves</span>
+        <span class="cargo">Coordenadora do setor</span>
+        <a href="https://wa.me/554932214270" target="_blank" rel="noopener"><svg><use href="#i-tel"/></svg>WhatsApp do setor: (49) 3221-4270</a>
+        <a href="mailto:npe.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>npe.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>WhatsApp: (49) 3221-4269</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Direção-Geral</span>
+        <span class="nome">Vilson Heck Junior</span>
+        <span class="cargo">Diretor-Geral</span>
+        <a href="mailto:direcao.lages@ifsc.edu.br"><svg><use href="#i-email"/></svg>direcao.lages@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4210</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Ensino, Pesquisa e Extensão</span>
+        <span class="nome">Silmar Primieri</span>
+        <span class="cargo">Diretor do DEPE</span>
+        <a href="mailto:depe.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>depe.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4209</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Técnico em Informática para Internet</span>
+        <span class="nome">Orlando Oliveira dos Santos</span>
+        <span class="cargo">Coordenador de curso</span>
+        <a href="mailto:informatica.tec.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>informatica.tec.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4255</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Técnico em Mecatrônica</span>
+        <span class="nome">Darlan Felipe Klotz</span>
+        <span class="cargo">Coordenador de curso</span>
+        <a href="mailto:mecatronica.tec.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>mecatronica.tec.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4251</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Técnico em Agricultura</span>
+        <span class="nome">Lucia Fernanda Ramires Felix</span>
+        <span class="cargo">Coordenadora de curso</span>
+        <a href="mailto:agroecologia.tec.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>agroecologia.tec.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4245</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Técnico em Biotecnologia</span>
+        <span class="nome">Leilane Costa de Conto</span>
+        <span class="cargo">Coordenadora de curso</span>
+        <a href="mailto:biotecnologia.tec.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>biotecnologia.tec.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>(49) 3221-4250</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Secretaria e Registro Acadêmico</span>
+        <span class="nome">Matrículas, cadastro e declarações</span>
+        <span class="cargo">Atualização de telefone e e-mail no SIGAA</span>
+        <a href="mailto:ra.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>ra.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>Fone/WhatsApp: (49) 3221-4215</span>
+      </div>
+      <div class="card contato">
+        <span class="setor">Outros</span>
+        <span class="nome">Recepção e Biblioteca</span>
+        <span class="cargo">&nbsp;</span>
+        <span class="l"><svg><use href="#i-tel"/></svg>Recepção: (49) 3221-4201</span>
+        <a href="mailto:bib.lgs@ifsc.edu.br"><svg><use href="#i-email"/></svg>bib.lgs@ifsc.edu.br</a>
+        <span class="l"><svg><use href="#i-tel"/></svg>Biblioteca: (49) 3221-4242</span>
+      </div>
+    </div>
+
+    <div class="tabela" style="margin-top:18px" data-p="professor">
+      <table>
+        <thead><tr><th>Precisa de</th><th>Procure</th></tr></thead>
+        <tbody>
+          <tr><td>Apoio pedagógico ou dúvida sobre um caso</td><td>Coordenação de Curso ou Coordenadoria Pedagógica · (49) 3221-4270 · npe.lgs@ifsc.edu.br</td></tr>
+          <tr><td>Fluxos e procedimentos do Código</td><td>Diretoria de Ensino da Reitoria · <a href="mailto:dir.ensino@ifsc.edu.br">dir.ensino@ifsc.edu.br</a> · (48) 3877-9018</td></tr>
+          <tr><td>Curso sobre o Código de Convivência (EaD, 20 h)</td><td><a href="mailto:assessoria.pedagogica@ifsc.edu.br">assessoria.pedagogica@ifsc.edu.br</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="subtit">Links importantes</h3>
+    <div class="links">
+      <a href="https://sigaa.ifsc.edu.br/sigaa/public/home.jsf" target="_blank" rel="noopener"><span>SIGAA<small>Notas, materiais e declarações</small></span><svg><use href="#i-seta"/></svg></a>
+      <a href="https://www.ifsc.edu.br/web/campus-lages/registro-academico" target="_blank" rel="noopener"><span>Entrega de atestados<small>Página do Registro Acadêmico</small></span><svg><use href="#i-seta"/></svg></a>
+      <a href="https://www.ifsc.edu.br/web/campus-lages/calendario-academico" target="_blank" rel="noopener"><span>Calendário Acadêmico<small>Datas do ano letivo</small></span><svg><use href="#i-seta"/></svg></a>
+      <a href="https://www.ifsc.edu.br/web/campus-lages/coordenadoria-pedagogica" target="_blank" rel="noopener"><span>Coordenadoria Pedagógica<small>Assistência Estudantil e editais</small></span><svg><use href="#i-seta"/></svg></a>
+      <a href="https://www.ifsc.edu.br/guia-do-estudante" target="_blank" rel="noopener"><span>Guia do Estudante<small>Direitos, serviços e orientações</small></span><svg><use href="#i-seta"/></svg></a>
+      <a href="https://ifsc.edu.br/web/campus-lages" target="_blank" rel="noopener"><span>Site do IFSC Lages<small>Notícias e informações</small></span><svg><use href="#i-seta"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="marca" href="#inicio" style="margin-bottom:14px">
+          <img class="logo logo-branco" src="logo.png" width="1422" height="393" alt="Instituto Federal de Santa Catarina, Câmpus Lages">
+        </a>
+        <p>Este resumo apoia a consulta rápida e <b>não substitui os documentos oficiais</b>. Em caso de divergência, valem as resoluções e o Manual da Família.</p>
+      </div>
+      <div>
+        <h4>Base normativa</h4>
+        <ul>
+          <li>Manual da Família 2027 · IFSC Lages</li>
+          <li>Res. CEPE/IFSC nº 63/2025 · Código de Convivência Discente</li>
+          <li>Res. CEPE/IFSC nº 67/2025 · Uso de celulares</li>
+          <li>Res. CEPE/IFSC nº 93/2026 · Fluxos do Código</li>
+          <li>Lei nº 15.100/2025 · Decreto nº 12.385/2025</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nesta página</h4>
+        <ul>
+          <li><a href="#manual">Manual da Família</a></li>
+          <li><a href="#codigo">Código de Convivência</a></li>
+          <li><a href="#celular">Uso do Celular</a></li>
+          <li><a href="#documentos">Documentos para download</a></li>
+          <li><a href="#contatos">Contatos e links</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape">IFSC · Câmpus Lages · Departamento de Ensino, Pesquisa e Extensão e Coordenadoria Pedagógica</div>
+  </div>
+</footer>
+
+<button class="topo-btn" id="topoBtn" aria-label="Voltar ao topo">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var perfis = {
+    todos:{titulo:"O essencial", tag:"para todos", dica:"Mostrando o conteúdo completo"},
+    aluno:{titulo:"O essencial para você, estudante", tag:"Estudante", dica:"Mostrando o que vale para estudantes"},
+    familia:{titulo:"O essencial para a família", tag:"Família", dica:"Mostrando o que vale para famílias"},
+    professor:{titulo:"O essencial para professores", tag:"Professor(a)", dica:"Mostrando o que vale para professores"}
+  };
+  var botoes = document.querySelectorAll(".seg button");
+  // O bloco "todos" do essencial só aparece no perfil Todos
+  var essTodos = document.querySelector('.ess-lista[data-p="todos"]');
+
+  function aplicar(p){
+    if(!perfis[p]) p = "todos";
+    document.body.setAttribute("data-perfil", p);
+    botoes.forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.set === p ? "true" : "false"); });
+    document.getElementById("essTitulo").textContent = perfis[p].titulo;
+    document.getElementById("essTag").textContent = perfis[p].tag;
+    document.getElementById("dicaPerfil").textContent = perfis[p].dica;
+    // No modo "todos", mostra apenas o resumo geral do essencial
+    document.querySelectorAll(".ess-lista").forEach(function(el){
+      el.style.display = (p === "todos") ? (el === essTodos ? "" : "none") : "";
+    });
+    try{ localStorage.setItem("ifsc-lages-perfil", p); }catch(e){}
+    if(history.replaceState){ history.replaceState(null, "", p === "todos" ? location.pathname + location.hash : "?perfil=" + p + location.hash); }
+  }
+  botoes.forEach(function(b){ b.addEventListener("click", function(){ aplicar(b.dataset.set); }); });
+  var inicial = new URLSearchParams(location.search).get("perfil");
+  if(!inicial){ try{ inicial = localStorage.getItem("ifsc-lages-perfil"); }catch(e){} }
+  aplicar(inicial || "todos");
+
+  // Abas de gravidade
+  var abas = document.querySelectorAll('.abas [role="tab"]');
+  abas.forEach(function(a, i){
+    a.addEventListener("click", function(){ ativar(a); });
+    a.addEventListener("keydown", function(e){
+      var n = null;
+      if(e.key === "ArrowRight") n = abas[(i+1)%abas.length];
+      if(e.key === "ArrowLeft") n = abas[(i-1+abas.length)%abas.length];
+      if(n){ e.preventDefault(); n.focus(); ativar(n); }
+    });
+  });
+  function ativar(a){
+    abas.forEach(function(x){
+      var on = x === a;
+      x.setAttribute("aria-selected", on);
+      x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute("aria-controls")).classList.toggle("on", on);
+    });
+  }
+  ativar(abas[0]);
+
+  // Menu móvel
+  var menu = document.getElementById("menu"), bm = document.getElementById("btnMenu");
+  bm.addEventListener("click", function(){
+    var ab = menu.classList.toggle("aberto");
+    bm.setAttribute("aria-expanded", ab);
+  });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ menu.classList.remove("aberto"); bm.setAttribute("aria-expanded", false); }); });
+
+  // Destaque da seção atual
+  var links = document.querySelectorAll("nav.menu a");
+  var secoes = ["manual","codigo","celular","documentos","contatos"].map(function(id){ return document.getElementById(id); });
+  var topoBtn = document.getElementById("topoBtn");
+  function rolar(){
+    var y = window.scrollY + 160, atual = null;
+    secoes.forEach(function(s){ if(s.offsetTop <= y) atual = s.id; });
+    links.forEach(function(l){ l.classList.toggle("ativo", l.getAttribute("href") === "#" + atual); });
+    topoBtn.classList.toggle("vis", window.scrollY > 600);
+  }
+  window.addEventListener("scroll", rolar, {passive:true}); rolar();
+  topoBtn.addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+
+  // Copiar modelo
+  var toast = document.getElementById("toast");
+  function avisar(t){ toast.textContent = t; toast.classList.add("vis"); setTimeout(function(){ toast.classList.remove("vis"); }, 2200); }
+  document.getElementById("copiar").addEventListener("click", function(){
+    var txt = document.getElementById("textoModelo").textContent;
+    if(navigator.clipboard && window.isSecureContext){
+      navigator.clipboard.writeText(txt).then(function(){ avisar("Modelo copiado"); }, falha);
+    } else { falha(); }
+    function falha(){
+      var r = document.createRange(); r.selectNodeContents(document.getElementById("textoModelo"));
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      try{ document.execCommand("copy"); avisar("Modelo copiado"); }catch(e){ avisar("Selecione o texto e copie com Ctrl+C"); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
